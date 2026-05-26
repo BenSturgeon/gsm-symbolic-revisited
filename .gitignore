@@ -1,0 +1,10 @@
+.env
+keys.json
+__pycache__/
+*.pyc
+venv/
+node_modules/
+data/generated_data/
+results/
+*.docx
+.DS_Store
